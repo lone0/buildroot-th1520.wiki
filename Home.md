@@ -1,8 +1,8 @@
-Welcome to the buildroot-revyos wiki!
+Welcome to the buildroot-T-head wiki!
 
 Buildroot creates toolchain and Linux rootfs for various CPU/ISA/boards.
 
-Buildroot-revyos is a fork that is customized with kernel, u-boot from SoC vendor T-Head. It is capable of building a working Linux for LicheePi 4A, a SBC that is powered by T-Head C910, a RISC-V based CPU core.
+Buildroot-T-head is a fork that is customized with kernel, u-boot from SoC vendor T-Head. It is capable of building a working Linux for LicheePi 4A, a SBC that is powered by T-Head C910, a RISC-V based CPU core.
 
 Usage:
 
