@@ -1,8 +1,10 @@
-Welcome to the buildroot-T-head wiki!
+# Buildroot for Lichee Pi 4A
 
 Buildroot creates toolchain and Linux rootfs for various CPU/ISA/boards.
 
 Buildroot-T-head is a fork that is customized with kernel, u-boot from SoC vendor T-Head. It is capable of building a working Linux for LicheePi 4A, a SBC that is powered by T-Head RISC-V SoC.
+
+![screenshot](https://pbs.twimg.com/media/FzevvlmWYAUNAKK?format=jpg)
 
 Usage:
 
@@ -26,7 +28,7 @@ Flash to the board:
 # fastboot flash root rootfs.ext2
 ```
 
-The upstream components that are used in this project are below:
+## The upstream components that are used in this project are below:
 
 |Component|Project URL|
 |---|---|
