@@ -38,3 +38,15 @@ Flash to the board:
 |opensbi|https://github.com/revyos/thead-opensbi|
 
 _Reference: https://github.com/sipeed/LicheePi4A/blob/pre-view/.gitmodules_
+
+## Enable Onboard WiFi
+
+The WiFi driver (rtw88-8723ds) requests a firmware binary file from rootfs, therefor can not be built into the kernel. After the system is up, run the following command to set it up.
+
+```
+# modprobe rtw88_8723ds
+# wpa_passphrase MY_SSID MY_PASSWORD > wpa.conf
+# wpa_supplicant -i wlan0 -c wpa.conf &
+# udhcpc -i wlan0
+```
+![WiFi](https://pbs.twimg.com/media/GWAa-3IXAAAWJr8?format=png&name=900x900)
