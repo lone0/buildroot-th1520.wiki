@@ -33,7 +33,7 @@ Flash to the board:
 |Component|Project URL|
 |---|---|
 |binutils|https://github.com/T-head-Semi/binutils-gdb.git|
-|kernel|https://github.com/revyos/thead-kernel.git|
+|kernel|https://github.com/revyos/th1520-linux-kernel.git|
 |u-boot|https://github.com/revyos/thead-u-boot.git|
 |opensbi|https://github.com/revyos/thead-opensbi|
 
